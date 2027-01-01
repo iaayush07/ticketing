@@ -29,6 +29,7 @@ public class SecurityConfig {
                         .requestMatchers(HttpMethod.GET, "/api/theatres").permitAll()
                         .requestMatchers(HttpMethod.POST, "/api/theatres").hasRole("PARTNER")
                         .requestMatchers(HttpMethod.PATCH, "/api/theatres/*/status").hasRole("ADMIN")
+                        .requestMatchers(HttpMethod.POST, "/api/theatres/*/screens").hasRole("PARTNER")
                         .anyRequest().authenticated())
                 .oauth2ResourceServer(oauth2 -> oauth2.jwt(Customizer.withDefaults()));
         return http.build();
