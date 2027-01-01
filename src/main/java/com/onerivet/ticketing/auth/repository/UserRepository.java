@@ -1,4 +1,4 @@
-package com.onerivet.ticketing.auth.Repository;
+package com.onerivet.ticketing.auth.repository;
 
 import com.onerivet.ticketing.auth.model.User;
 import org.springframework.data.jpa.repository.JpaRepository;

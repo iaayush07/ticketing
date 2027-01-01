@@ -1,6 +1,6 @@
 package com.onerivet.ticketing.auth.service;
 
-import com.onerivet.ticketing.auth.Repository.UserRepository;
+import com.onerivet.ticketing.auth.repository.UserRepository;
 import com.onerivet.ticketing.auth.dto.LoginRequest;
 import com.onerivet.ticketing.auth.dto.LoginResponse;
 import com.onerivet.ticketing.auth.dto.RegisterRequest;
@@ -59,7 +59,7 @@ public class AuthService {
                 .email(user.getEmail())
                 .fullName(user.getFullName())
                 .phone(user.getPhone())
-                .role(Role.CUSTOMER)
+                .role(user.getRole())
                 .build();
     }
 }
